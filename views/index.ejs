@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Your Hero</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Titan+One&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="styles/main.css">
+
+</head>
+
+<body>
+
+  </div>
+
+  <!-- ✅ ปุ่ม Pagination -->
+  <div class="pagination">
+    <% if (currentPage> 1) { %>
+      <a href="/?page=<%= currentPage - 1 %>">⬅️ Previous</a>
+      <% } %>
+
+        <a>Page <%= currentPage %> / <%= lastPage %></a>
+
+        <% if (hasNext) { %>
+          <a href="/?page=<%= currentPage + 1 %>">Next ➡️</a>
+          <% } %>
+  </div>
+
+  <h1>What's your Hero?</h1>
+  <div class="container">
+    <% hero.forEach(hero=> {%>
+      <div class = "center">
+        <div class="card"
+          style="background-image: url('<%= hero.images.webp?.image_url || hero.images.jpg.image_url %>');">
+          <p>
+            <%= hero.name %> (<%= hero.name_kanji %>)
+          </p>
+        </div>
+        <div class="user" >
+          <strong>Favorites:</strong>
+          <%= hero.favorites.toLocaleString() %>
+        </div>
+      </div>
+      <%});%>
+  </div>
+</body>
+
+</html>

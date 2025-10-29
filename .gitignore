@@ -1,0 +1,17 @@
+# Ignore node modules
+node_modules/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Optional cache folders
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
